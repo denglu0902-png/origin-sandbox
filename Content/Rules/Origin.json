@@ -1,0 +1,20 @@
+{
+  "stamina": {
+    "stamina_capacity_points": 100,
+    "minimum_action_stamina_points": 10,
+    "stamina_regen_delay_ms": 1400,
+    "regen_points_per_second": 15
+  },
+  "recipes": [
+    {"recipe_id":"split_board", "station":"hands", "ingredient_item_ids":["log","log"], "output_item_id":"board"},
+    {"recipe_id":"wood_box", "station":"table", "ingredient_item_ids":["log","log","log","log"], "output_item_id":"crate"},
+    {"recipe_id":"hew_log", "station":"hew", "ingredient_item_ids":["log"], "output_item_id":"slat"},
+    {"recipe_id":"hew_board", "station":"hew", "ingredient_item_ids":["board"], "output_item_id":"slat"},
+    {"recipe_id":"wood_frame", "station":"table", "ingredient_item_ids":["slat","slat","slat","slat"], "output_item_id":"brick_mold"},
+    {"recipe_id":"press_clay", "station":"mold", "ingredient_item_ids":["clay"], "output_item_id":"wet_blank"},
+    {"recipe_id":"air_dry", "station":"rack", "ingredient_item_ids":["wet_blank"], "seconds":8, "output_item_id":"dry_blank"},
+    {"recipe_id":"char", "station":"kiln_low_air", "ingredient_item_ids":["log"], "fuel":"log", "seconds":12, "output_item_id":"charcoal"},
+    {"recipe_id":"burn", "station":"kiln_open", "ingredient_item_ids":["log"], "fuel":"log", "seconds":8, "output_item_id":"ash"},
+    {"recipe_id":"fire_brick", "station":"kiln_open", "ingredient_item_ids":["dry_blank"], "fuel":"log", "seconds":14, "output_item_id":"brick"}
+  ]
+}

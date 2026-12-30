@@ -1,0 +1,42 @@
+# Unreal build products and local data
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Builds/
+Build/
+Archive/
+*.log
+*.pdb
+*.dmp
+*.zip
+*.pak
+*.utoc
+*.ucas
+*.exe
+*.dll
+*.key
+*.pfx
+*.pem
+.env
+.env.*
+**/Worlds/
+**/WoodTemplates/
+**/Config/User*.ini
+# Created from Art by Tools/FirstBuild.ps1. May embed local import paths.
+/Content/M_Forest.uasset
+/Content/Surfaces/
+# Local development tools
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.user
+*.vcxproj*
+*.VC.db
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

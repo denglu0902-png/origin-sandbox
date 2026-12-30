@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.jpg binary
+*.png binary
+*.bin binary
+*.stl binary
+*.locres binary
+*.locmeta binary
+*.uasset binary
+*.umap binary
+*.csv text eol=crlf
